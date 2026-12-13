@@ -1,0 +1,455 @@
+{
+  "defaultLocale": "zhCN",
+  "locales": {
+    "zhCN": {
+      "code": "zhCN",
+      "bcp47": "zh-CN",
+      "label": "简体中文",
+      "shortLabel": "简中",
+      "siteTitle": "日冕知识库",
+      "description": "日冕工作室所属项目技术文档、LauncherX 启动器指南、Minecraft 技术规范与疑难解答知识库。",
+      "hero": {
+        "badge": "CSKB—001 / CORONA STUDIO KNOWLEDGE BASE",
+        "displayTop": "CORONA",
+        "displayBottom": "KNOWLEDGE",
+        "subtitle": "日冕工作室所属项目技术文档、LauncherX 启动器指南、CMFS 服务器说明与 Minecraft 技术规范。",
+        "primaryCta": { "text": "开始阅读", "link": "/zhCN/guide/" },
+        "secondaryCta": { "text": "联系我们", "link": "/zhCN/guide/contact" },
+        "repoCta": { "text": "文档仓库", "link": "https://github.com/Corona-Studio/docs" },
+        "quickTopics": [
+          { "label": "LauncherX 启动器", "link": "/zhCN/lxguide/startup/" },
+          { "label": "ProjBobcat", "link": "/zhCN/projbobcat/" },
+          { "label": "CMFS 服务器", "link": "/zhCN/CMFS/" },
+          { "label": "皮肤规范", "link": "/zhCN/skin/" },
+          { "label": "常见问题", "link": "/zhCN/lxguide/faq" }
+        ]
+      },
+      "features": [
+        {
+          "icon": "help-circle",
+          "title": "疑难解答",
+          "details": "在这里查看并解决游玩或开发过程中遇到的各种问题。"
+        },
+        {
+          "icon": "cat",
+          "title": "开发文档",
+          "details": "正在使用来自 Corona Studio 的开源项目？在这里你可以查看对应的技术文档。"
+        },
+        {
+          "icon": "puzzle",
+          "title": "标准和规范",
+          "details": "在知识库中，您可以查阅到 MineCraft 游戏的部分技术规范（例如皮肤或材质）。"
+        },
+        {
+          "icon": "compass",
+          "title": "各种指引",
+          "details": "甚至包含入门 Minecraft 的导引。"
+        },
+        {
+          "icon": "wrench",
+          "title": "开放、共筑、分享",
+          "details": "知识库的一切内容在经过我们筛查后均可展现于众！访问我们的 GitHub 仓库来提交新内容和翻译吧！"
+        },
+        {
+          "icon": "refresh-cw",
+          "title": "持续更新",
+          "details": "我们一直在更新和完善内容。请时不时来看看吧！"
+        }
+      ],
+      "ecosystemTitle": "其他 Corona Studio 链接",
+      "ecosystemLinks": [
+        { "title": "Corona Studio 官网", "link": "https://corona.studio/", "tag": "OFFICIAL" },
+        { "title": "CraftMineFun", "link": "https://craftmine.fun/", "tag": "CMFS" },
+        { "title": "服务状态一览", "link": "https://csss.vot.moe/", "tag": "STATUS" },
+        { "title": "GitHub（团队）", "link": "https://github.com/Corona-Studio", "tag": "SOURCE" },
+        { "title": "AFDian（老腊肉）", "link": "https://afdian.com/a/launcherx/", "tag": "SPONSOR" },
+        { "title": "查看友链", "link": "/zhCN/guide/links", "tag": "LINKS" }
+      ],
+      "ui": {
+        "searchPlaceholder": "搜索文档、LauncherX、ProjBobcat、CMFS…",
+        "searchShortcut": "搜索知识库",
+        "searchNoResults": "未找到匹配的文档，请尝试其他关键词或切换全语言搜索。",
+        "searchScopeCurrent": "仅当前语言",
+        "searchScopeAll": "全部语言",
+        "searchRecent": "最近搜索",
+        "searchDevFallback": "本地索引模式",
+        "tracksTitle": "知识板块导航",
+        "tracksKicker": "01 / KNOWLEDGE TRACKS",
+        "featuresTitle": "为什么使用日冕知识库",
+        "featuresKicker": "02 / CAPABILITIES",
+        "directoryTitle": "快速索引与生态入口",
+        "directoryKicker": "03 / DIRECTORY & ECOSYSTEM",
+        "ctaKicker": "04 / OPEN KNOWLEDGE",
+        "ctaTitle": "开放、共筑、分享。",
+        "ctaDescription": "CSKB 基于 MIT 协议开源维护。欢迎提交勘误、补充教程或参与多语言本地化。",
+        "articlesUnit": "篇文档",
+        "browseTrack": "进入板块",
+        "contributeTitle": "参与共建",
+        "contributeDesc": "在 GitHub 上提交 PR 或贡献新语言翻译。",
+        "onThisPage": "本页目录",
+        "editOnGithub": "在 GitHub 上编辑此页",
+        "lastUpdated": "更新于",
+        "prevPage": "上一页",
+        "nextPage": "下一页",
+        "backToTop": "返回顶部",
+        "copyCode": "复制",
+        "copied": "已复制",
+        "copyLink": "复制链接",
+        "linkCopied": "页面链接已复制",
+        "filterSidebar": "筛选本语言目录…",
+        "sidebarMenu": "文档目录",
+        "themeSettings": "外观主题",
+        "themeLight": "浅色",
+        "themeDark": "深色",
+        "themeSystem": "跟随系统",
+        "languageSettings": "切换语言",
+        "translationFallbackNotice": "未翻译页面将跳转至目标语言首页",
+        "wipTitle": "内容施工中 (WIP)",
+        "wipDescription": "此文档条目仍在编写或整理中，欢迎通过 GitHub 协助完善内容。",
+        "minRead": "分钟阅读",
+        "wordsUnit": "字词",
+        "homeAriaLabel": "返回日冕知识库首页",
+        "mainNavigation": "主导航",
+        "footerLicense": "使用 MIT 协议开源发行 · 日冕工作室",
+        "notFoundTitle": "页面未找到",
+        "notFoundDescription": "请求的文档路径不存在或已迁移。您可以搜索知识库或返回各语言首页。"
+      }
+    },
+    "enUS": {
+      "code": "enUS",
+      "bcp47": "en-US",
+      "label": "English (US)",
+      "shortLabel": "EN",
+      "siteTitle": "Corona Studio Knowledge Base",
+      "description": "Technical documentation, LauncherX guides, ProjBobcat docs, and Minecraft specifications by Corona Studio.",
+      "hero": {
+        "badge": "CSKB—001 / CORONA STUDIO KNOWLEDGE BASE",
+        "displayTop": "CORONA",
+        "displayBottom": "KNOWLEDGE",
+        "subtitle": "Technical documentation for Corona Studio projects, LauncherX user guides, and Minecraft community specifications.",
+        "primaryCta": { "text": "Get Started", "link": "/enUS/guide/" },
+        "secondaryCta": { "text": "Our Team", "link": "/enUS/team" },
+        "repoCta": { "text": "GitHub Repo", "link": "https://github.com/Corona-Studio/docs" },
+        "quickTopics": [
+          { "label": "LauncherX Startup", "link": "/enUS/lxguide/startup/" },
+          { "label": "ProjBobcat", "link": "/enUS/projbobcat/" },
+          { "label": "CMFS", "link": "/enUS/CMFS/" },
+          { "label": "Skin Specs", "link": "/enUS/skin/" }
+        ]
+      },
+      "features": [
+        {
+          "icon": "help-circle",
+          "title": "Troubleshooting",
+          "details": "View and solve various problems encountered during gameplay or development here."
+        },
+        {
+          "icon": "cat",
+          "title": "Development Documentation",
+          "details": "Using open source projects from Corona Studio? Here you can view their technical documentation."
+        },
+        {
+          "icon": "puzzle",
+          "title": "Standards & Specifications",
+          "details": "In the knowledge base, you can check out technical specifications for Minecraft (such as skins or textures)."
+        },
+        {
+          "icon": "compass",
+          "title": "Practical Guides",
+          "details": "Step-by-step setup instructions for LauncherX across Windows, macOS, and Linux."
+        },
+        {
+          "icon": "wrench",
+          "title": "Open & Collaborative",
+          "details": "Contribute improvements, fixes, and translations directly through our GitHub repository."
+        },
+        {
+          "icon": "refresh-cw",
+          "title": "Continuously Updated",
+          "details": "Documentation evolves alongside LauncherX, ProjBobcat, and our community services."
+        }
+      ],
+      "ecosystemTitle": "Corona Studio Links",
+      "ecosystemLinks": [
+        { "title": "Corona Studio Home", "link": "https://corona.studio/", "tag": "OFFICIAL" },
+        { "title": "CraftMineFun", "link": "https://craftmine.fun/", "tag": "CMFS" },
+        { "title": "Service Status", "link": "https://csss.vot.moe/", "tag": "STATUS" },
+        { "title": "GitHub Org", "link": "https://github.com/Corona-Studio", "tag": "SOURCE" },
+        { "title": "Docs Repository", "link": "https://github.com/Corona-Studio/docs", "tag": "CONTRIBUTE" }
+      ],
+      "ui": {
+        "searchPlaceholder": "Search docs, LauncherX, ProjBobcat, CMFS…",
+        "searchShortcut": "Search KB",
+        "searchNoResults": "No matching documents found. Try another keyword or search all locales.",
+        "searchScopeCurrent": "Current Locale",
+        "searchScopeAll": "All Locales",
+        "searchRecent": "Recent Searches",
+        "searchDevFallback": "Local index mode",
+        "tracksTitle": "Knowledge Tracks",
+        "tracksKicker": "01 / KNOWLEDGE TRACKS",
+        "featuresTitle": "Capabilities",
+        "featuresKicker": "02 / CAPABILITIES",
+        "directoryTitle": "Quick Directory & Links",
+        "directoryKicker": "03 / DIRECTORY & ECOSYSTEM",
+        "ctaKicker": "04 / OPEN KNOWLEDGE",
+        "ctaTitle": "Open, shared, maintained together.",
+        "ctaDescription": "CSKB is published under the MIT license. Help expand documentation or contribute translations on GitHub.",
+        "articlesUnit": "articles",
+        "browseTrack": "Open Track",
+        "contributeTitle": "Contribute",
+        "contributeDesc": "Submit PRs or help translate documentation into more languages.",
+        "onThisPage": "On This Page",
+        "editOnGithub": "Edit this page on GitHub",
+        "lastUpdated": "Last updated",
+        "prevPage": "Previous",
+        "nextPage": "Next",
+        "backToTop": "Top",
+        "copyCode": "Copy",
+        "copied": "Copied",
+        "copyLink": "Copy link",
+        "linkCopied": "Page link copied",
+        "filterSidebar": "Filter navigation…",
+        "sidebarMenu": "Documentation Menu",
+        "themeSettings": "Theme",
+        "themeLight": "Light",
+        "themeDark": "Dark",
+        "themeSystem": "System",
+        "languageSettings": "Language",
+        "translationFallbackNotice": "Untranslated pages jump to target locale home",
+        "wipTitle": "Work in Progress (WIP)",
+        "wipDescription": "This documentation entry is still being written or updated. Contributions on GitHub are welcome.",
+        "minRead": "min read",
+        "wordsUnit": "words",
+        "homeAriaLabel": "Back to Corona Studio Knowledge Base",
+        "mainNavigation": "Main Navigation",
+        "footerLicense": "Published under the MIT license · Corona Studio",
+        "notFoundTitle": "Page Not Found",
+        "notFoundDescription": "The requested document does not exist or has moved. Search the knowledge base or choose a locale below."
+      }
+    },
+    "zhTW": {
+      "code": "zhTW",
+      "bcp47": "zh-TW",
+      "label": "繁體中文",
+      "shortLabel": "繁中",
+      "siteTitle": "日冕知識庫",
+      "description": "Corona Studio（日冕工作室）所屬專案技術文檔、LauncherX 指南與 Minecraft 技術規範知識庫。",
+      "hero": {
+        "badge": "CSKB—001 / CORONA STUDIO KNOWLEDGE BASE",
+        "displayTop": "CORONA",
+        "displayBottom": "KNOWLEDGE",
+        "subtitle": "日冕工作室所屬專案技術文檔、LauncherX 啟動器儀表盤指南與 Minecraft 技術規範。",
+        "primaryCta": { "text": "開始閱讀", "link": "/zhTW/guide/" },
+        "secondaryCta": { "text": "我們的團隊", "link": "/zhTW/team" },
+        "repoCta": { "text": "查看 GitHub 倉庫", "link": "https://github.com/Corona-Studio/docs" },
+        "quickTopics": [
+          { "label": "ProjBobcat", "link": "/zhTW/projbobcat/" },
+          { "label": "儀表盤元件", "link": "/zhTW/dashboard/" },
+          { "label": "CMFS", "link": "/zhTW/CMFS/" },
+          { "label": "皮膚規範", "link": "/zhTW/skin/" }
+        ]
+      },
+      "features": [
+        {
+          "icon": "help-circle",
+          "title": "疑難解答",
+          "details": "在這裡查看並解決遊玩或開發過程中遇到的各種問題。"
+        },
+        {
+          "icon": "cat",
+          "title": "開發文檔",
+          "details": "正在使用來自 Corona Studio 的開源項目？在這裡你可以查看他們的技術文檔。"
+        },
+        {
+          "icon": "puzzle",
+          "title": "標準和規範",
+          "details": "在知識庫中，您可以查閱到 MineCraft 遊戲的部分技術規範（例如皮膚或材質）。"
+        },
+        {
+          "icon": "compass",
+          "title": "實用指南",
+          "details": "涵蓋啟動器儀表盤搜尋元件與開發配置導引。"
+        },
+        {
+          "icon": "wrench",
+          "title": "開放、共築、分享",
+          "details": "歡迎透過 GitHub 倉庫提交新內容、勘誤與繁體中文本地化貢獻。"
+        },
+        {
+          "icon": "refresh-cw",
+          "title": "持續更新",
+          "details": "我們持續完善各專案文檔與知識庫內容。"
+        }
+      ],
+      "ecosystemTitle": "其他 Corona Studio 連結",
+      "ecosystemLinks": [
+        { "title": "Corona Studio 官網", "link": "https://corona.studio/", "tag": "OFFICIAL" },
+        { "title": "CraftMineFun", "link": "https://craftmine.fun/", "tag": "CMFS" },
+        { "title": "服務狀態一覽", "link": "https://csss.vot.moe/", "tag": "STATUS" },
+        { "title": "GitHub（團隊）", "link": "https://github.com/Corona-Studio", "tag": "SOURCE" },
+        { "title": "GitHub 文檔倉庫", "link": "https://github.com/Corona-Studio/docs", "tag": "CONTRIBUTE" }
+      ],
+      "ui": {
+        "searchPlaceholder": "搜尋文檔、ProjBobcat、儀表盤、CMFS…",
+        "searchShortcut": "搜尋知識庫",
+        "searchNoResults": "找不到符合的文檔，請嘗試其他關鍵字或切換全語言搜尋。",
+        "searchScopeCurrent": "僅目前語言",
+        "searchScopeAll": "全部語言",
+        "searchRecent": "最近搜尋",
+        "searchDevFallback": "本地索引模式",
+        "tracksTitle": "知識板塊導航",
+        "tracksKicker": "01 / KNOWLEDGE TRACKS",
+        "featuresTitle": "知識庫特性",
+        "featuresKicker": "02 / CAPABILITIES",
+        "directoryTitle": "快速索引與生態入口",
+        "directoryKicker": "03 / DIRECTORY & ECOSYSTEM",
+        "ctaKicker": "04 / OPEN KNOWLEDGE",
+        "ctaTitle": "開放、共築、分享。",
+        "ctaDescription": "使用 MIT 協議發行。歡迎在 GitHub 上協助補充技術文檔與翻譯。",
+        "articlesUnit": "篇文檔",
+        "browseTrack": "進入板塊",
+        "contributeTitle": "參與共建",
+        "contributeDesc": "在 GitHub 上提交 PR 或貢獻翻譯。",
+        "onThisPage": "本頁目錄",
+        "editOnGithub": "在 GitHub 上編輯此頁",
+        "lastUpdated": "更新於",
+        "prevPage": "上一頁",
+        "nextPage": "下一頁",
+        "backToTop": "返回頂部",
+        "copyCode": "複製",
+        "copied": "已複製",
+        "copyLink": "複製連結",
+        "linkCopied": "頁面連結已複製",
+        "filterSidebar": "篩選本語言目錄…",
+        "sidebarMenu": "文檔目錄",
+        "themeSettings": "外觀主題",
+        "themeLight": "淺色",
+        "themeDark": "深色",
+        "themeSystem": "跟隨系統",
+        "languageSettings": "切換語言",
+        "translationFallbackNotice": "未翻譯頁面將跳轉至目標語言首頁",
+        "wipTitle": "內容施工中 (WIP)",
+        "wipDescription": "此文檔條目仍在編寫或整理中，歡迎透過 GitHub 協助完善內容。",
+        "minRead": "分鐘閱讀",
+        "wordsUnit": "字詞",
+        "homeAriaLabel": "返回日冕知識庫首頁",
+        "mainNavigation": "主導航",
+        "footerLicense": "使用 MIT 協議發行 · 日冕工作室",
+        "notFoundTitle": "頁面未找到",
+        "notFoundDescription": "請求的文檔路徑不存在或已遷移，請搜尋知識庫或選擇其他語言首頁。"
+      }
+    },
+    "ruRU": {
+      "code": "ruRU",
+      "bcp47": "ru-RU",
+      "label": "Русский",
+      "shortLabel": "RU",
+      "siteTitle": "База знаний Corona Studio",
+      "description": "Техническая документация проектов Corona Studio, руководства LauncherX, ProjBobcat и спецификации Minecraft.",
+      "hero": {
+        "badge": "CSKB—001 / CORONA STUDIO KNOWLEDGE BASE",
+        "displayTop": "CORONA",
+        "displayBottom": "KNOWLEDGE",
+        "subtitle": "Техническая документация проектов Corona Studio, руководства по LauncherX и спецификации Minecraft.",
+        "primaryCta": { "text": "Начало работы", "link": "/ruRU/guide/" },
+        "secondaryCta": { "text": "Наша команда", "link": "/ruRU/team" },
+        "repoCta": { "text": "Репозиторий GitHub", "link": "https://github.com/Corona-Studio/docs" },
+        "quickTopics": [
+          { "label": "ProjBobcat", "link": "/ruRU/projbobcat/" },
+          { "label": "Панель управления", "link": "/ruRU/dashboard/" },
+          { "label": "CMFS", "link": "/ruRU/CMFS/" },
+          { "label": "Скины", "link": "/ruRU/skin/" }
+        ]
+      },
+      "features": [
+        {
+          "icon": "help-circle",
+          "title": "Поиск и устранение неисправностей",
+          "details": "Здесь вы можете найти и решить различные проблемы, возникающие во время игры или разработки."
+        },
+        {
+          "icon": "cat",
+          "title": "Документация для разработчиков",
+          "details": "Используете проекты с открытым исходным кодом от Corona Studio? Здесь доступна техническая документация."
+        },
+        {
+          "icon": "puzzle",
+          "title": "Стандарты и спецификации",
+          "details": "В базе знаний собраны технические спецификации для Minecraft, включая форматы скинов и ресурсов."
+        },
+        {
+          "icon": "compass",
+          "title": "Практические руководства",
+          "details": "Пошаговые инструкции по настройке LauncherX и компонентов панели управления."
+        },
+        {
+          "icon": "wrench",
+          "title": "Открытое сообщество",
+          "details": "База знаний открыта для улучшений и переводов через репозиторий GitHub."
+        },
+        {
+          "icon": "refresh-cw",
+          "title": "Постоянные обновления",
+          "details": "Материалы регулярно дополняются и уточняются командой и участниками сообщества."
+        }
+      ],
+      "ecosystemTitle": "Ссылки Corona Studio",
+      "ecosystemLinks": [
+        { "title": "Официальный сайт", "link": "https://corona.studio/", "tag": "OFFICIAL" },
+        { "title": "CraftMineFun", "link": "https://craftmine.fun/", "tag": "CMFS" },
+        { "title": "Статус сервисов", "link": "https://csss.vot.moe/", "tag": "STATUS" },
+        { "title": "GitHub команды", "link": "https://github.com/Corona-Studio", "tag": "SOURCE" },
+        { "title": "Репозиторий docs", "link": "https://github.com/Corona-Studio/docs", "tag": "CONTRIBUTE" }
+      ],
+      "ui": {
+        "searchPlaceholder": "Поиск по документации, ProjBobcat, CMFS…",
+        "searchShortcut": "Поиск",
+        "searchNoResults": "Ничего не найдено. Попробуйте другой запрос или поиск по всем языкам.",
+        "searchScopeCurrent": "Текущий язык",
+        "searchScopeAll": "Все языки",
+        "searchRecent": "Недавние запросы",
+        "searchDevFallback": "Локальный индекс",
+        "tracksTitle": "Разделы документации",
+        "tracksKicker": "01 / KNOWLEDGE TRACKS",
+        "featuresTitle": "Возможности базы знаний",
+        "featuresKicker": "02 / CAPABILITIES",
+        "directoryTitle": "Быстрый каталог и ссылки",
+        "directoryKicker": "03 / DIRECTORY & ECOSYSTEM",
+        "ctaKicker": "04 / OPEN KNOWLEDGE",
+        "ctaTitle": "Открытая база знаний.",
+        "ctaDescription": "Распространяется по лицензии MIT. Помогите дополнить статьи или переводы на GitHub.",
+        "articlesUnit": "статей",
+        "browseTrack": "Открыть раздел",
+        "contributeTitle": "Участие",
+        "contributeDesc": "Отправляйте PR и переводы в репозиторий GitHub.",
+        "onThisPage": "На этой странице",
+        "editOnGithub": "Редактировать на GitHub",
+        "lastUpdated": "Обновлено",
+        "prevPage": "Назад",
+        "nextPage": "Далее",
+        "backToTop": "Наверх",
+        "copyCode": "Копировать",
+        "copied": "Скопировано",
+        "copyLink": "Копировать ссылку",
+        "linkCopied": "Ссылка скопирована",
+        "filterSidebar": "Фильтр по разделу…",
+        "sidebarMenu": "Меню документации",
+        "themeSettings": "Тема",
+        "themeLight": "Светлая",
+        "themeDark": "Тёмная",
+        "themeSystem": "Системная",
+        "languageSettings": "Язык",
+        "translationFallbackNotice": "Непереведённые страницы ведут на главную языка",
+        "wipTitle": "В разработке (WIP)",
+        "wipDescription": "Эта страница ещё находится в процессе написания. Вы можете помочь на GitHub.",
+        "minRead": "мин чтения",
+        "wordsUnit": "слов",
+        "homeAriaLabel": "На главную базы знаний Corona Studio",
+        "mainNavigation": "Навигация",
+        "footerLicense": "Распространяется по лицензии MIT · Corona Studio",
+        "notFoundTitle": "Страница не найдена",
+        "notFoundDescription": "Запрошенная страница не существует или была перемещена. Воспользуйтесь поиском или выберите раздел."
+      }
+    }
+  }
+}

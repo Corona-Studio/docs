@@ -1,0 +1,701 @@
+{
+  "zhCN": {
+    "nav": [
+      { "text": "日冕指南", "link": "/zhCN/guide/" },
+      { "text": "LauncherX", "link": "/zhCN/lxguide/startup/" },
+      { "text": "ProjBobcat", "link": "/zhCN/projbobcat/" },
+      {
+        "text": "MC 相关资源",
+        "items": [
+          { "text": "CMFS", "link": "/zhCN/CMFS/" },
+          { "text": "启程 Minecraft", "link": "/zhCN/mc-starter/" },
+          { "text": "皮肤规范", "link": "/zhCN/skin/" },
+          { "text": "Skript 导引", "link": "/zhCN/skript/" }
+        ]
+      },
+      { "text": "我们的团队", "link": "/zhCN/guide/team" }
+    ],
+    "sidebar": [
+      {
+        "text": "日冕指南",
+        "icon": "book-open",
+        "description": "工作室介绍、团队成员、交流群条款、赞助与翻译贡献指南。",
+        "collapsed": false,
+        "items": [
+          { "text": "开始", "link": "/zhCN/guide/" },
+          { "text": "我们的团队", "link": "/zhCN/guide/team" },
+          { "text": "指路官方", "link": "/zhCN/guide/contact" },
+          { "text": "加入我们!", "link": "/zhCN/guide/joinus" },
+          {
+            "text": "标准和规则(公开件)",
+            "link": "/zhCN/guide/standard/",
+            "collapsed": true,
+            "items": [
+              { "text": "LauncherX稳定版构建许可测试标准", "link": "/zhCN/guide/standard/lx-stable-test-standard" },
+              { "text": "Corona Studio公开交流群管理规定和条款(全文)", "link": "/zhCN/guide/standard/code-of-open-groups" },
+              { "text": "CMFS测试标准", "link": "/zhCN/guide/standard/cmfs-stable-test-general-standard", "badge": "WIP" },
+              { "text": "审核规则", "link": "/zhCN/guide/code_of_joining_application", "badge": "WIP" },
+              { "text": "CSA账户", "link": "/zhCN/guide/account" },
+              { "text": "CSKB单元组件", "link": "/zhCN/guide/standard/cskb-formula" },
+              { "text": "通用隐私政策和最终用户许可协议", "link": "/zhCN/geula" }
+            ]
+          },
+          {
+            "text": "综合操作指导",
+            "link": "/zhCN/guide/general/",
+            "collapsed": true,
+            "items": [
+              { "text": "给我们打赏赞助吧!", "link": "/zhCN/guide/general/donate" },
+              { "text": "提交翻译贡献", "link": "/zhCN/guide/general/contribute-to-i18n" },
+              { "text": "辨识计算机环境", "link": "/zhCN/guide/general/check-system" }
+            ]
+          },
+          { "text": "友情链接", "link": "/zhCN/guide/links" }
+        ]
+      },
+      {
+        "text": "ProjBobcat",
+        "icon": "cat",
+        "description": "面向 .NET 的开源 Minecraft 启动核心：安装器、验证模型、资源补全与解析器。",
+        "collapsed": true,
+        "items": [
+          { "text": "简介", "link": "/zhCN/projbobcat/" },
+          { "text": "开始", "link": "/zhCN/projbobcat/beforeWeStart" },
+          {
+            "text": "安装与配置",
+            "link": "/zhCN/projbobcat/installationAndConfig",
+            "items": [
+              { "text": "配置 Azure 应用", "link": "/zhCN/projbobcat/createNewAzureApp" }
+            ]
+          },
+          {
+            "text": "验证模型",
+            "collapsed": true,
+            "link": "/zhCN/projbobcat/authenticators/",
+            "items": [
+              { "text": "离线验证模型", "link": "/zhCN/projbobcat/authenticators/offline" },
+              { "text": "Yggdrasil 验证模型（旧版）", "link": "/zhCN/projbobcat/authenticators/yggdrasil" },
+              { "text": "Microsoft 验证模型（新版）", "link": "/zhCN/projbobcat/authenticators/microsoft" }
+            ]
+          },
+          {
+            "text": "安装器",
+            "collapsed": true,
+            "link": "/zhCN/projbobcat/installers/",
+            "items": [
+              { "text": "CurseForge 整合包安装器", "link": "/zhCN/projbobcat/installers/curseforge" },
+              { "text": "Fabric 安装器", "link": "/zhCN/projbobcat/installers/fabric" },
+              { "text": "Forge 安装器", "link": "/zhCN/projbobcat/installers/forge" },
+              { "text": "LiteLoader 安装器", "link": "/zhCN/projbobcat/installers/liteloader" },
+              { "text": "Optifine 安装器", "link": "/zhCN/projbobcat/installers/optifine" },
+              { "text": "Quilt 安装器", "link": "/zhCN/projbobcat/installers/quilt" }
+            ]
+          },
+          {
+            "text": "资源补全器",
+            "link": "/zhCN/projbobcat/resourceCompleter/",
+            "items": [
+              {
+                "text": "资源解析器",
+                "collapsed": true,
+                "link": "/zhCN/projbobcat/resourceCompleter/resourceInfoResolver/",
+                "items": [
+                  { "text": "Assets 解析器", "link": "/zhCN/projbobcat/resourceCompleter/resourceInfoResolver/assetInfoResolver" },
+                  { "text": "log4j 日志格式化组件解析器", "link": "/zhCN/projbobcat/resourceCompleter/resourceInfoResolver/gameLoggingInfoResolver" },
+                  { "text": "Libraries 解析器", "link": "/zhCN/projbobcat/resourceCompleter/resourceInfoResolver/libraryInfoResolver" },
+                  { "text": "版本信息解析器", "link": "/zhCN/projbobcat/resourceCompleter/resourceInfoResolver/versionInfoResolver" }
+                ]
+              },
+              { "text": "创建和配置补全器", "link": "/zhCN/projbobcat/resourceCompleter/createAndConfigCompleter" }
+            ]
+          },
+          {
+            "text": "附加解析器",
+            "link": "/zhCN/projbobcat/additionalParsers/",
+            "items": [
+              { "text": "游戏档案解析器", "link": "/zhCN/projbobcat/additionalParsers/gameProfileParser" },
+              { "text": "账户档案解析器", "link": "/zhCN/projbobcat/additionalParsers/accountProfileParser" }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Minecraft",
+        "icon": "blocks",
+        "description": "Minecraft 入门教程、联机方法、异常排查与皮肤技术规范。",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "启程Minecraft",
+            "link": "/zhCN/mc-starter/",
+            "collapsed": true,
+            "items": [
+              { "text": "获取Minecraft", "link": "/zhCN/mc-starter/get-minecraft" },
+              { "text": "开始玩吧! (Java版)", "link": "/zhCN/mc-starter/start-the-game-java", "badge": "WIP" },
+              { "text": "获取资源 (材质包、光影、地图...)", "link": "/zhCN/mc-starter/assets-and-mods", "badge": "WIP" },
+              { "text": "要一起玩吗?", "link": "/zhCN/mc-starter/play-together" },
+              { "text": "常用链接", "link": "/zhCN/mc-starter/useful-links" },
+              {
+                "text": "进阶指引",
+                "link": "/zhCN/mc-starter/advanced/",
+                "collapsed": true,
+                "items": [
+                  {
+                    "text": "异常分析",
+                    "link": "/zhCN/mc-starter/advanced/analyze-exception/",
+                    "collapsed": true,
+                    "items": [
+                      { "text": "1. 游戏前检查", "link": "/zhCN/mc-starter/advanced/analyze-exception/1_environment" }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          { "text": "皮肤规范", "link": "/zhCN/skin/" }
+        ]
+      },
+      {
+        "text": "LauncherX 启动器指南",
+        "icon": "rocket",
+        "description": "跨平台安装与排错、设置项全解、P2P 联机、整合包与高阶奇技。",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "初次启动",
+            "link": "/zhCN/lxguide/startup/",
+            "collapsed": true,
+            "items": [
+              { "text": "针对 Windows 系统", "link": "/zhCN/lxguide/startup/perOsSetup/windows" },
+              { "text": "针对 macOS 系统", "link": "/zhCN/lxguide/startup/perOsSetup/macOS" },
+              { "text": "针对 Linux 系统", "link": "/zhCN/lxguide/startup/perOsSetup/linux" },
+              {
+                "text": "其他",
+                "link": "/zhCN/lxguide/startup/others/",
+                "collapsed": true,
+                "items": [
+                  { "text": "Windows 7", "link": "/zhCN/lxguide/startup/others/win7" },
+                  { "text": "Linux配置教程", "link": "/zhCN/lxguide/startup/others/Linux-Guide" }
+                ]
+              }
+            ]
+          },
+          { "text": "常见问题", "link": "/zhCN/lxguide/faq" },
+          { "text": "问题反馈?", "link": "/zhCN/lxguide/report-issue" },
+          {
+            "text": "LauncherX设置",
+            "link": "/zhCN/lxguide/settings/",
+            "collapsed": true,
+            "items": [
+              {
+                "text": "专题",
+                "link": "/zhCN/lxguide/settings/special/",
+                "collapsed": true,
+                "items": [
+                  { "text": "Linux去除标题栏", "link": "/zhCN/lxguide/settings/special/linux-as-others" },
+                  { "text": "帐户管理", "link": "/zhCN/lxguide/settings/special/manage-accounts" },
+                  { "text": "检测网络", "link": "/zhCN/lxguide/settings/special/check-network" },
+                  { "text": "个性化Tips", "link": "/zhCN/lxguide/settings/special/customize-launcher" },
+                  { "text": "版本隔离与独立设置", "link": "/zhCN/lxguide/settings/special/independent-config" }
+                ]
+              },
+              {
+                "text": "分类",
+                "link": "/zhCN/lxguide/settings/item/",
+                "collapsed": true,
+                "items": [
+                  { "text": "全局游戏设置", "link": "/zhCN/lxguide/settings/item/global" },
+                  { "text": "“外观”", "link": "/zhCN/lxguide/settings/item/customize", "badge": "WIP" },
+                  { "text": "网络", "link": "/zhCN/lxguide/settings/item/network" },
+                  { "text": "多人游戏", "link": "/zhCN/lxguide/settings/item/multi-game" },
+                  { "text": "“高级”", "link": "/zhCN/lxguide/settings/item/advanced", "badge": "WIP" },
+                  { "text": "启动器账户", "link": "/zhCN/lxguide/settings/item/lx-account" },
+                  { "text": "其他", "link": "/zhCN/lxguide/settings/item/others" }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "LauncherX功能",
+            "link": "/zhCN/lxguide/features/",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "奇技",
+                "link": "/zhCN/lxguide/features/tricks/",
+                "collapsed": true,
+                "items": [
+                  { "text": "调试翻译文档", "link": "/zhCN/lxguide/features/tricks/debug-lang-file" },
+                  { "text": "关闭动画", "link": "/zhCN/lxguide/features/tricks/disable-animation" },
+                  { "text": "客户端限制", "link": "/zhCN/lxguide/features/tricks/restricted-client" },
+                  { "text": "为什么不能同时跑四个游戏", "link": "/zhCN/lxguide/features/tricks/set-task-queue" },
+                  { "text": "指定默认Java并生成完整包", "link": "/zhCN/lxguide/features/tricks/default-jre-for-pack" },
+                  { "text": "环境变量", "link": "/zhCN/lxguide/features/tricks/env-vars" },
+                  { "text": "更多图标下载", "link": "/zhCN/lxguide/features/tricks/icons" }
+                ]
+              },
+              { "text": "安装游戏", "link": "/zhCN/lxguide/features/installing-games" },
+              { "text": "游戏列表", "link": "/zhCN/lxguide/features/gamelist" },
+              {
+                "text": "仪表板",
+                "link": "/zhCN/lxguide/features/dashboard/",
+                "collapsed": true,
+                "items": [
+                  { "text": "聚合搜索", "link": "/zhCN/lxguide/features/dashboard/search" }
+                ]
+              },
+              { "text": "整合包支持", "link": "/zhCN/lxguide/features/modpack-support" },
+              { "text": "实时日志和错误分析器", "link": "/zhCN/lxguide/features/log-window", "badge": "WIP" },
+              { "text": "P2P联机", "link": "/zhCN/lxguide/features/p2p" },
+              { "text": "游戏图标", "link": "/zhCN/lxguide/features/icon" },
+              { "text": "服务器管理", "link": "/zhCN/lxguide/features/manage-server" },
+              { "text": "测试启动", "link": "/zhCN/lxguide/features/launch-test" }
+            ]
+          },
+          {
+            "text": "名词解释和其他导引",
+            "link": "/zhCN/lxguide/others/",
+            "collapsed": true,
+            "items": [
+              { "text": "常见名词一览", "link": "/zhCN/lxguide/others/general" },
+              { "text": "测试导引: 切换更新通道", "link": "/zhCN/lxguide/others/switch-channel" },
+              { "text": "测试导引: 善用日志", "link": "/zhCN/lxguide/others/report-with-logs" },
+              { "text": "优化配置: 下载合适的JRE", "link": "/zhCN/lxguide/others/download-jre" },
+              { "text": "优化配置: 启动参数", "link": "/zhCN/lxguide/others/args" },
+              { "text": "优化配置: 合理配置内存和GC、JavaAgent", "link": "/zhCN/lxguide/others/adjust-ram-gc-ja" }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "CMFS",
+        "icon": "server",
+        "description": "CraftMineFun 群组服务器：Pure 生存、Radost 小游戏与 Mood 计划指南。",
+        "collapsed": true,
+        "items": [
+          { "text": "简介", "link": "/zhCN/CMFS/" },
+          {
+            "text": "服务器",
+            "link": "/zhCN/CMFS/servers/",
+            "collapsed": true,
+            "items": [
+              {
+                "text": "CMFS-Pure",
+                "link": "/zhCN/CMFS/servers/pure/",
+                "items": [
+                  { "text": "生存【Pure】", "link": "/zhCN/CMFS/servers/pure/survival" },
+                  { "text": "小游戏【Radost】", "link": "/zhCN/CMFS/servers/pure/radost" },
+                  { "text": "日冕重工审核", "link": "/zhCN/CMFS/servers/pure/exam" }
+                ]
+              },
+              {
+                "text": "CMFS-Mood",
+                "link": "/zhCN/CMFS/servers/mood/",
+                "items": [
+                  { "text": "LappLand", "link": "/zhCN/CMFS/servers/mood/lappland" }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "帮助!",
+            "link": "/zhCN/CMFS/help/",
+            "collapsed": true,
+            "items": [
+              { "text": "无效的会话？", "link": "/zhCN/CMFS/help/invalid-session" },
+              {
+                "text": "Pure服务器指南",
+                "link": "/zhCN/CMFS/help/guide-pure/",
+                "collapsed": true,
+                "items": [
+                  { "text": "生存：规则", "link": "/zhCN/CMFS/help/guide-pure/survival-rules" },
+                  { "text": "生存：命令", "link": "/zhCN/CMFS/help/guide-pure/survival-commands" },
+                  { "text": "生存：特别玩法", "link": "/zhCN/CMFS/help/guide-pure/survival-gameplay", "badge": "WIP" }
+                ]
+              },
+              {
+                "text": "Radost 小游戏指南",
+                "link": "/zhCN/CMFS/help/guide-radost/",
+                "collapsed": true,
+                "items": [
+                  { "text": "首页/共建说明", "link": "/zhCN/CMFS/help/guide-radost/" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Skript导引",
+        "icon": "code-2",
+        "description": "面向 Minecraft 服务端脚本插件 Skript 的中文入门与语法实践。",
+        "collapsed": true,
+        "items": [
+          { "text": "入门: 准备工作", "link": "/zhCN/skript/" },
+          { "text": "入门: 正式开始", "link": "/zhCN/skript/startup" },
+          { "text": "注册起始点", "link": "/zhCN/skript/register-entry" }
+        ]
+      },
+      {
+        "text": "通用隐私政策和最终用户协议",
+        "icon": "shield-check",
+        "description": "日冕工作室通用隐私政策、账户使用条款与软件最终用户许可协议。",
+        "link": "/zhCN/geula"
+      }
+    ]
+  },
+  "enUS": {
+    "nav": [
+      { "text": "Guide", "link": "/enUS/guide/" },
+      { "text": "LauncherX", "link": "/enUS/lxguide/startup/" },
+      { "text": "ProjBobcat", "link": "/enUS/projbobcat/" },
+      {
+        "text": "Minecraft Related",
+        "items": [
+          { "text": "CMFS", "link": "/enUS/CMFS/" },
+          { "text": "Skin Specs", "link": "/enUS/skin/" }
+        ]
+      },
+      { "text": "Our Team", "link": "/enUS/team" }
+    ],
+    "sidebar": [
+      {
+        "text": "Guide",
+        "icon": "book-open",
+        "description": "Introduction to Corona Studio Knowledge Base and team roster.",
+        "collapsed": false,
+        "items": [
+          { "text": "Start", "link": "/enUS/guide/" },
+          { "text": "Our Team", "link": "/enUS/team" }
+        ]
+      },
+      {
+        "text": "CMFS",
+        "icon": "server",
+        "description": "CraftMineFun Server introduction and server overview.",
+        "collapsed": true,
+        "items": [
+          { "text": "Introduction", "link": "/enUS/CMFS/" }
+        ]
+      },
+      {
+        "text": "LauncherX Guide",
+        "icon": "rocket",
+        "description": "Cross-platform first launch setup, account binding, and dashboard tools.",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Startup",
+            "link": "/enUS/lxguide/startup/",
+            "collapsed": true,
+            "items": [
+              { "text": "For Windows", "link": "/enUS/lxguide/startup/perOsSetup/windows" },
+              { "text": "For macOS", "link": "/enUS/lxguide/startup/perOsSetup/macOS" },
+              { "text": "For Linux", "link": "/enUS/lxguide/startup/perOsSetup/linux" }
+            ]
+          },
+          { "text": "Initial Setup: Add account", "link": "/enUS/lxguide/add-game-account" },
+          { "text": "Dashboard", "link": "/enUS/dashboard/" },
+          { "text": "Aggregated Search", "link": "/enUS/dashboard/search" }
+        ]
+      },
+      {
+        "text": "Minecraft",
+        "icon": "blocks",
+        "description": "Minecraft skin specifications and layout references.",
+        "collapsed": true,
+        "items": [
+          { "text": "Skin Specs", "link": "/enUS/skin/" }
+        ]
+      },
+      {
+        "text": "ProjBobcat",
+        "icon": "cat",
+        "description": "Open-source .NET Minecraft launch core: authenticators, installers, and resolvers.",
+        "collapsed": true,
+        "items": [
+          { "text": "Introduction", "link": "/enUS/projbobcat/" },
+          { "text": "Start", "link": "/enUS/projbobcat/beforeWeStart" },
+          {
+            "text": "Install and Configuration",
+            "link": "/enUS/projbobcat/installationAndConfig",
+            "items": [
+              { "text": "Configure Azure App", "link": "/enUS/projbobcat/createNewAzureApp" }
+            ]
+          },
+          {
+            "text": "Authenticators",
+            "collapsed": true,
+            "link": "/enUS/projbobcat/authenticators/",
+            "items": [
+              { "text": "Offline Authenticate", "link": "/enUS/projbobcat/authenticators/offline" },
+              { "text": "Yggdrasil Authenticate (OLD)", "link": "/enUS/projbobcat/authenticators/yggdrasil" },
+              { "text": "Microsoft Authenticate (NEW)", "link": "/enUS/projbobcat/authenticators/microsoft" }
+            ]
+          },
+          {
+            "text": "Installers",
+            "collapsed": true,
+            "link": "/enUS/projbobcat/installers/",
+            "items": [
+              { "text": "CurseForge Package Installer", "link": "/enUS/projbobcat/installers/curseforge" },
+              { "text": "Fabric Installer", "link": "/enUS/projbobcat/installers/fabric" },
+              { "text": "Forge Installer", "link": "/enUS/projbobcat/installers/forge" },
+              { "text": "LiteLoader Installer", "link": "/enUS/projbobcat/installers/liteloader" },
+              { "text": "Optifine Installer", "link": "/enUS/projbobcat/installers/optifine" },
+              { "text": "Quilt Installer", "link": "/enUS/projbobcat/installers/quilt" }
+            ]
+          },
+          {
+            "text": "Resource Completer",
+            "link": "/enUS/projbobcat/resourceCompleter/",
+            "items": [
+              {
+                "text": "Resource Info Resolver",
+                "collapsed": true,
+                "link": "/enUS/projbobcat/resourceCompleter/resourceInfoResolver/",
+                "items": [
+                  { "text": "Assets Resolver", "link": "/enUS/projbobcat/resourceCompleter/resourceInfoResolver/assetInfoResolver" },
+                  { "text": "log4j Logging Resolver", "link": "/enUS/projbobcat/resourceCompleter/resourceInfoResolver/gameLoggingInfoResolver" },
+                  { "text": "Libraries Resolver", "link": "/enUS/projbobcat/resourceCompleter/resourceInfoResolver/libraryInfoResolver" },
+                  { "text": "Version Information Resolver", "link": "/enUS/projbobcat/resourceCompleter/resourceInfoResolver/versionInfoResolver" }
+                ]
+              },
+              { "text": "Create and Configure a Completer", "link": "/enUS/projbobcat/resourceCompleter/createAndConfigCompleter" }
+            ]
+          },
+          {
+            "text": "Additional Parser",
+            "link": "/enUS/projbobcat/additionalParsers/",
+            "items": [
+              { "text": "Game Archive Parser", "link": "/enUS/projbobcat/additionalParsers/gameProfileParser" },
+              { "text": "Account Profile Parser", "link": "/enUS/projbobcat/additionalParsers/accountProfileParser" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "zhTW": {
+    "nav": [
+      { "text": "指南", "link": "/zhTW/guide/" },
+      { "text": "ProjBobcat", "link": "/zhTW/projbobcat/" },
+      {
+        "text": "MC 相關資源",
+        "items": [
+          { "text": "CMFS", "link": "/zhTW/CMFS/" },
+          { "text": "皮膚規範", "link": "/zhTW/skin/" }
+        ]
+      },
+      { "text": "我們的團隊", "link": "/zhTW/team" }
+    ],
+    "sidebar": [
+      {
+        "text": "指南",
+        "icon": "book-open",
+        "description": "日冕知識庫繁體中文導覽與團隊成員介紹。",
+        "collapsed": false,
+        "items": [
+          { "text": "開始", "link": "/zhTW/guide/" },
+          { "text": "我們的團隊", "link": "/zhTW/team" }
+        ]
+      },
+      {
+        "text": "CMFS",
+        "icon": "server",
+        "description": "CraftMineFun 群組伺服器簡介。",
+        "collapsed": true,
+        "items": [
+          { "text": "簡介", "link": "/zhTW/CMFS/" }
+        ]
+      },
+      {
+        "text": "LauncherX 啟動器 - 儀表盤",
+        "icon": "rocket",
+        "description": "啟動器儀表盤與聚合搜尋元件說明。",
+        "collapsed": true,
+        "items": [
+          { "text": "儀表盤", "link": "/zhTW/dashboard/" },
+          { "text": "聚合搜尋元件", "link": "/zhTW/dashboard/search" }
+        ]
+      },
+      {
+        "text": "Minecraft",
+        "icon": "blocks",
+        "description": "Minecraft 皮膚格式與規範。",
+        "collapsed": true,
+        "items": [
+          { "text": "皮膚規範", "link": "/zhTW/skin/" }
+        ]
+      },
+      {
+        "text": "ProjBobcat",
+        "icon": "cat",
+        "description": "開源 .NET Minecraft 啟動核心開發文檔。",
+        "collapsed": true,
+        "items": [
+          { "text": "簡介", "link": "/zhTW/projbobcat/" },
+          { "text": "開始", "link": "/zhTW/projbobcat/beforeWeStart" },
+          {
+            "text": "安裝與配置",
+            "link": "/zhTW/projbobcat/installationAndConfig",
+            "items": [
+              { "text": "配置 Azure 應用", "link": "/zhTW/projbobcat/createNewAzureApp" }
+            ]
+          },
+          {
+            "text": "安裝器",
+            "collapsed": true,
+            "link": "/zhTW/projbobcat/installers/",
+            "items": [
+              { "text": "CurseForge 整合包安裝器", "link": "/zhTW/projbobcat/installers/curseforge" },
+              { "text": "Fabric 安裝器", "link": "/zhTW/projbobcat/installers/fabric" },
+              { "text": "Forge 安裝器", "link": "/zhTW/projbobcat/installers/forge" },
+              { "text": "LiteLoader 安裝器", "link": "/zhTW/projbobcat/installers/liteloader" },
+              { "text": "Optifine 安裝器", "link": "/zhTW/projbobcat/installers/optifine" },
+              { "text": "Quilt 安裝器", "link": "/zhTW/projbobcat/installers/quilt" }
+            ]
+          },
+          {
+            "text": "資源補全器",
+            "link": "/zhTW/projbobcat/resourceCompleter/",
+            "items": [
+              {
+                "text": "資源解析器",
+                "collapsed": true,
+                "link": "/zhTW/projbobcat/resourceCompleter/resourceInfoResolver/",
+                "items": [
+                  { "text": "Assets 解析器", "link": "/zhTW/projbobcat/resourceCompleter/resourceInfoResolver/assetInfoResolver" },
+                  { "text": "log4j 日誌格式化元件解析器", "link": "/zhTW/projbobcat/resourceCompleter/resourceInfoResolver/gameLoggingInfoResolver" },
+                  { "text": "Libraries 解析器", "link": "/zhTW/projbobcat/resourceCompleter/resourceInfoResolver/libraryInfoResolver" },
+                  { "text": "版本資訊解析器", "link": "/zhTW/projbobcat/resourceCompleter/resourceInfoResolver/versionInfoResolver" }
+                ]
+              },
+              { "text": "建立和配置補全器", "link": "/zhTW/projbobcat/resourceCompleter/createAndConfigCompleter" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ruRU": {
+    "nav": [
+      { "text": "Руководство", "link": "/ruRU/guide/" },
+      { "text": "ProjBobcat", "link": "/ruRU/projbobcat/" },
+      {
+        "text": "Ресурсы Minecraft",
+        "items": [
+          { "text": "CMFS", "link": "/ruRU/CMFS/" },
+          { "text": "Спецификация скинов", "link": "/ruRU/skin/" }
+        ]
+      },
+      { "text": "Наша команда", "link": "/ruRU/team" }
+    ],
+    "sidebar": [
+      {
+        "text": "Руководство",
+        "icon": "book-open",
+        "description": "Начальное руководство и информация о команде Corona Studio.",
+        "collapsed": false,
+        "items": [
+          { "text": "Начало", "link": "/ruRU/guide/" },
+          { "text": "Наша команда", "link": "/ruRU/team" }
+        ]
+      },
+      {
+        "text": "CMFS",
+        "icon": "server",
+        "description": "Информация о комплексе серверов CraftMineFun.",
+        "collapsed": true,
+        "items": [
+          { "text": "Введение", "link": "/ruRU/CMFS/" }
+        ]
+      },
+      {
+        "text": "LauncherX — Панель управления",
+        "icon": "rocket",
+        "description": "Компоненты панели управления и агрегированного поиска LauncherX.",
+        "collapsed": true,
+        "items": [
+          { "text": "Панель управления", "link": "/ruRU/dashboard/" },
+          { "text": "Агрегированный поиск", "link": "/ruRU/dashboard/search" }
+        ]
+      },
+      {
+        "text": "Minecraft",
+        "icon": "blocks",
+        "description": "Технические спецификации скинов Minecraft.",
+        "collapsed": true,
+        "items": [
+          { "text": "Спецификация скинов", "link": "/ruRU/skin/" }
+        ]
+      },
+      {
+        "text": "ProjBobcat",
+        "icon": "cat",
+        "description": "Ядро запуска Minecraft для .NET: аутентификаторы, установщики и загрузчики ресурсов.",
+        "collapsed": true,
+        "items": [
+          { "text": "Введение", "link": "/ruRU/projbobcat/" },
+          { "text": "Начало работы", "link": "/ruRU/projbobcat/beforeWeStart" },
+          {
+            "text": "Установка и настройка",
+            "link": "/ruRU/projbobcat/installationAndConfig",
+            "items": [
+              { "text": "Настройка приложения Azure", "link": "/ruRU/projbobcat/createNewAzureApp" }
+            ]
+          },
+          {
+            "text": "Модели аутентификации",
+            "collapsed": true,
+            "link": "/ruRU/projbobcat/authenticators/",
+            "items": [
+              { "text": "Офлайн-аутентификация", "link": "/ruRU/projbobcat/authenticators/offline" },
+              { "text": "Yggdrasil (устаревшая)", "link": "/ruRU/projbobcat/authenticators/yggdrasil" },
+              { "text": "Microsoft (новая)", "link": "/ruRU/projbobcat/authenticators/microsoft" }
+            ]
+          },
+          {
+            "text": "Установщики",
+            "collapsed": true,
+            "link": "/ruRU/projbobcat/installers/",
+            "items": [
+              { "text": "Установщик сборок CurseForge", "link": "/ruRU/projbobcat/installers/curseforge" },
+              { "text": "Установщик Fabric", "link": "/ruRU/projbobcat/installers/fabric" },
+              { "text": "Установщик Forge", "link": "/ruRU/projbobcat/installers/forge" },
+              { "text": "Установщик LiteLoader", "link": "/ruRU/projbobcat/installers/liteloader" },
+              { "text": "Установщик Optifine", "link": "/ruRU/projbobcat/installers/optifine" },
+              { "text": "Установщик Quilt", "link": "/ruRU/projbobcat/installers/quilt" }
+            ]
+          },
+          {
+            "text": "Загрузчик ресурсов",
+            "link": "/ruRU/projbobcat/resourceCompleter/",
+            "items": [
+              {
+                "text": "Анализаторы ресурсов",
+                "collapsed": true,
+                "link": "/ruRU/projbobcat/resourceCompleter/resourceInfoResolver/",
+                "items": [
+                  { "text": "Анализатор Assets", "link": "/ruRU/projbobcat/resourceCompleter/resourceInfoResolver/assetInfoResolver" },
+                  { "text": "Анализатор log4j", "link": "/ruRU/projbobcat/resourceCompleter/resourceInfoResolver/gameLoggingInfoResolver" },
+                  { "text": "Анализатор Libraries", "link": "/ruRU/projbobcat/resourceCompleter/resourceInfoResolver/libraryInfoResolver" },
+                  { "text": "Анализатор версий", "link": "/ruRU/projbobcat/resourceCompleter/resourceInfoResolver/versionInfoResolver" }
+                ]
+              },
+              { "text": "Создание и настройка загрузчика", "link": "/ruRU/projbobcat/resourceCompleter/createAndConfigCompleter" }
+            ]
+          },
+          {
+            "text": "Дополнительные парсеры",
+            "link": "/ruRU/projbobcat/additionalParsers/",
+            "items": [
+              { "text": "Парсер игровых профилей", "link": "/ruRU/projbobcat/additionalParsers/gameProfileParser" },
+              { "text": "Парсер профилей аккаунта", "link": "/ruRU/projbobcat/additionalParsers/accountProfileParser" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

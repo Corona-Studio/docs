@@ -1,0 +1,101 @@
+{
+  "title": {
+    "zhCN": "我们的团队",
+    "enUS": "Our Team",
+    "zhTW": "我們的團隊",
+    "ruRU": "Наша команда"
+  },
+  "lead": {
+    "zhCN": "Corona Studio（日冕工作室）是以 Minecraft 游戏第三方服务为业务核心的、由专业人士和爱好者组成的团队，前身是 CMFL 启动器开发组。",
+    "enUS": "Corona Studio is a team of professionals and enthusiasts with Minecraft third-party game services as its core business, formerly the CMFL development team.",
+    "zhTW": "Corona Studio（日冕工作室）是以 Minecraft 遊戲第三方服務為業務核心的、由專業人士和愛好者組成的團隊，前身是 CMFL 啟動器開發組。",
+    "ruRU": "Corona Studio (日冕工作室) — это команда профессионалов и энтузиастов, основной деятельностью которой являются сторонние сервисы для игры Minecraft. Ранее известна как команда разработчиков CMFL Launcher."
+  },
+  "members": [
+    {
+      "id": "laolarou726",
+      "avatar": "https://www.github.com/laolarou726.png",
+      "github": "https://github.com/laolarou726",
+      "name": {
+        "zhCN": "老腊肉",
+        "enUS": "laolarou726",
+        "zhTW": "老臘肉",
+        "ruRU": "老腊肉"
+      },
+      "role": {
+        "zhCN": "创建者",
+        "enUS": "Founder",
+        "zhTW": "建立者",
+        "ruRU": "Создатель"
+      }
+    },
+    {
+      "id": "CodingEric",
+      "avatar": "https://github.com/CodingEric.png",
+      "github": "https://github.com/CodingEric",
+      "name": {
+        "zhCN": "CodingEric",
+        "enUS": "CodingEric",
+        "zhTW": "CodingEric",
+        "ruRU": "CodingEric"
+      },
+      "role": {
+        "zhCN": "UI / UX",
+        "enUS": "UI / UX",
+        "zhTW": "UI / UX",
+        "ruRU": "UI / UX"
+      }
+    },
+    {
+      "id": "leon-o",
+      "avatar": "https://github.com/leon-o.png",
+      "github": "https://github.com/leon-o",
+      "name": {
+        "zhCN": "Leon",
+        "enUS": "Leon",
+        "zhTW": "Leon",
+        "ruRU": "Leon"
+      },
+      "role": {
+        "zhCN": "UI、后端服务、运维",
+        "enUS": "UI, Back-end, Operator and Maintainer",
+        "zhTW": "UI、後端服務、運維",
+        "ruRU": "UI, бэкенд-сервисы, эксплуатация и обслуживание"
+      }
+    },
+    {
+      "id": "komorebi64",
+      "avatar": "https://github.com/komorebi64.png",
+      "github": "https://github.com/komorebi64",
+      "name": {
+        "zhCN": "Croteco",
+        "enUS": "Croteco",
+        "zhTW": "Croteco",
+        "ruRU": "Croteco"
+      },
+      "role": {
+        "zhCN": "后端服务、运维",
+        "enUS": "Back-end, Operator and Maintainer",
+        "zhTW": "後端服務、運維",
+        "ruRU": "Бэкенд-сервисы, эксплуатация и обслуживание"
+      }
+    },
+    {
+      "id": "fr1g",
+      "avatar": "https://github.com/fr1g.png",
+      "github": "https://github.com/fr1g",
+      "name": {
+        "zhCN": "法棍",
+        "enUS": "Feiron Iguista",
+        "zhTW": "法棍",
+        "ruRU": "法棍"
+      },
+      "role": {
+        "zhCN": "前端、MC 服务器运维",
+        "enUS": "Front-end, Minecraft Server Operator and Maintainer",
+        "zhTW": "前端、MC 伺服器運維",
+        "ruRU": "Фронтенд, эксплуатация и обслуживание Minecraft серверов"
+      }
+    }
+  ]
+}

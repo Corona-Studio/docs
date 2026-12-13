@@ -1,0 +1,48 @@
+{
+  "friendLinks": [
+    {
+      "title": "Microsoft Learn*",
+      "link": "https://learn.microsoft.com/",
+      "desc": "微软官方文档",
+      "tag": "ONE-WAY"
+    },
+    {
+      "title": "Skript Hub*",
+      "link": "https://skripthub.net/",
+      "desc": "第三方Skript文档",
+      "tag": "ONE-WAY"
+    },
+    {
+      "title": "【续】维基档案馆",
+      "link": "https://continue-project.netlify.app/",
+      "desc": "SnowCutie的插件文档汉化合集Continue Project",
+      "tag": "ARCHIVE"
+    },
+    {
+      "title": "LeafMC Docs",
+      "link": "https://www.leafmc.one/zh/docs/getting-started",
+      "desc": "高性能优化服务端Leaf的官方文档",
+      "tag": "DOCS"
+    },
+    {
+      "title": "Natsurainko's blog",
+      "link": "https://natsurainko.github.io/",
+      "desc": "开发者Natsurainko的博客，积累了一些相关教程。",
+      "tag": "BLOG"
+    },
+    {
+      "title": "NitWikit^?",
+      "link": "https://nitwikit.8aka.org",
+      "desc": "十分详尽的第三方 MC 开服教程",
+      "tag": "TEMP-ONE-WAY"
+    }
+  ],
+  "sponsors": [
+    {
+      "title": "云联小白/集云社",
+      "link": "https://idc.mcmc.run/",
+      "desc": "专注游戏服务器租赁的服务商【云联小白】，其长期为CMFS提供免费服务器。联系QQ：395426",
+      "tag": "INFRA SPONSOR"
+    }
+  ]
+}
